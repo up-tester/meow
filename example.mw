@@ -1,0 +1,7 @@
+say welcome to meow col cyan
+inp Enter your name <
+say hi, {inp}! col green
+inp Enter your bdate <
+say Bdate: {inp} col yellow
+say Thanks col red
+stop
